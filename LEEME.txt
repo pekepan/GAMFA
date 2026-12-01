@@ -1,0 +1,43 @@
+GAMFA™ 2026/27 — WEB OFICIAL
+================================
+
+ARCHIVOS
+- index.html: estructura y contenido de la web.
+- styles.css: diseño visual.
+- script.js: alineaciones, noticias y menú.
+
+VISTA PREVIA
+Abre index.html con Chrome, Edge o Firefox. La web estática funciona sin servidor.
+Se necesita conexión a internet para descargar las fuentes tipográficas de Google; si no,
+se usarán fuentes alternativas.
+
+PUBLICAR GRATIS CON GITHUB PAGES
+1. Crea una cuenta en https://github.com si todavía no tienes.
+2. Para obtener exactamente https://gamfa.github.io, el nombre de usuario de GitHub
+   debe ser "gamfa" y el repositorio debe llamarse exactamente "gamfa.github.io".
+   Si "gamfa" no es tu usuario, GitHub Pages usará otra dirección, por ejemplo
+   https://TU-USUARIO.github.io.
+3. Crea un repositorio público con el nombre adecuado.
+4. Sube index.html, styles.css y script.js (y este LEEME.txt si quieres).
+5. En el repositorio entra en Settings > Pages.
+6. En "Build and deployment", selecciona "Deploy from a branch".
+7. Elige la rama "main" y la carpeta "/ (root)", y pulsa Save.
+8. Espera a que GitHub Pages publique la web. La dirección aparecerá en Settings > Pages.
+
+ACTUALIZAR NOTICIAS
+Abre script.js y localiza la lista "const news = [...]".
+Cambia los títulos, textos, tipos y fechas. Para añadir una noticia, copia un bloque
+de noticia separado por comas.
+
+ACTUALIZAR ALINEACIONES
+En script.js localiza "const lineups". Cambia los nombres y las posiciones x/y.
+Los valores x e y son porcentajes dentro del campo (0 a 100).
+
+IMPORTANTE
+- GitHub Pages es gratuito para sitios públicos en los planes que lo permiten.
+- No se puede garantizar que el nombre de usuario "gamfa" esté disponible.
+- La web contiene escudos tipográficos provisionales; sustituye esos diseños por
+  los escudos oficiales cuando añadas los archivos de imagen.
+- La clasificación muestra las posiciones conocidas, pero deja los puntos como "—"
+  porque no se han facilitado cifras oficiales de puntos.
+- Las alineaciones son un esquema ilustrativo, no una confirmación táctica oficial.
